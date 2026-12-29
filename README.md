@@ -2,8 +2,6 @@
 
 A fun offline multiplayer party game where everyone gets the same secret word except one player — the **Guesser**. The Guesser must identify the secret word using only 3 hints from the other players!
 
-🔗 **Live Demo:** https://joyslab.github.io/Guesser---Web-Game/
-
 ## 🎮 How to Play
 
 1. **Secret Cards:** Pass the phone to each player. Everyone except one player receives the same secret word. One player receives the message **"You have to guess."**
