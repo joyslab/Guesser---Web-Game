@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080e1b" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Imposter — Secret Word Party Game</title>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="top">
+        <div class="brand">
+          <div class="brand-mark">🕵️</div>
+          <div>
+            <h1>GUESSER...</h1>
+            <small
+              >Developer :
+              <a href="https://github.com/joyslab" target="_blank"
+                >Sadman Joy</a
+              ></small
+            >
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="btn ghost small" id="guideBtn">ⓘ How to play</button
+          ><button class="btn ghost small" id="editBtn">⚙ Players</button>
+        </div>
+      </header>
+      <section class="panel" id="game"></section>
+    </main>
+    <div
+      class="modal-backdrop"
+      id="guideModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="guideTitle"
+    >
+      <div class="modal">
+        <div class="row">
+          <h2 id="guideTitle">How to play</h2>
+          <button class="btn ghost small closeModal">✕</button>
+        </div>
+        <ol>
+          <li>
+            <b>Secret cards:</b> Pass the phone to each player. Everyone except
+            one player receives the same secret word. One player receives the
+            message <b>You have to guess</b>.
+          </li>
+          <li>
+            <b>Reveal who is the Guesser:</b> The guesser should reveal that
+            he/she is the guesser after all players open the secret card.
+          </li>
+          <li>
+            <b>Guess:</b> The guesser should identify the secret word only
+            getting 3 hints from other players.
+          </li>
+          <li>
+            <b>Scoring:</b> All the normal players will get the same score but
+            if the guesser identify the word he/she will get the score otherwise
+            he/she will get 0.
+          </li>
+          <li>
+            <b>New round:</b> Start another round to randomly choose a fresh
+            word and a new guesser.
+          </li>
+        </ol>
+      </div>
+    </div>
+    <div
+      class="modal-backdrop"
+      id="playersModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="playersTitle"
+    >
+      <div class="modal">
+        <div class="row">
+          <h2 id="playersTitle">Manage players</h2>
+          <button class="btn ghost small closeModal">✕</button>
+        </div>
+        <p class="sub" style="font-size: 13px; margin-bottom: 12px">
+          One player per line. Use at least 3 players.
+        </p>
+        <textarea
+          class="field"
+          id="playerInput"
+          rows="6"
+          spellcheck="false"
+        ></textarea>
+        <div class="help" style="margin: 8px 0 15px">
+          Changing the player list starts a fresh round and clears all progress.
+        </div>
+        <div class="row">
+          <button class="btn ghost closeModal">Cancel</button
+          ><button class="btn primary" id="savePlayers">
+            Save & start round
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
